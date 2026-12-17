@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-17T01:03:12.590294+00:00",
-  "total": 25375,
+  "updated_at": "2026-12-17T11:03:41.695481+00:00",
+  "total": 25381,
   "counts": {
     "senarius": 3099,
-    "quindecim": 3855,
-    "mensarius": 1373,
-    "quinarius": 7187,
-    "vigintus": 3011,
+    "quindecim": 3856,
+    "mensarius": 1374,
+    "quinarius": 7188,
+    "vigintus": 3012,
     "septenus": 2481,
-    "duplex": 3044,
+    "duplex": 3045,
     "septemcol": 910,
-    "senatrev": 415
+    "senatrev": 416
   },
-  "version": 1797469392
+  "version": 1797505421
 }
